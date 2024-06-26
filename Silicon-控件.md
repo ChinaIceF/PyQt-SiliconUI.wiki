@@ -2,7 +2,7 @@
 **这里是所有 SiliconUI 所提供控件的列表**
 
 ``_SiLabel.py_``
-* [SiLabel.SiLabel](https://github.com/ChinaIceF/PyQt-SiliconUI/wiki/SiLabel)
+* [SiLabel.SiLabel](https://github.com/ChinaIceF/PyQt-SiliconUI/wiki/SiLabel.py#silabel)
 * SiLabel.SiPixLabel
 * SiLabel.SiDraggableLabel
 
