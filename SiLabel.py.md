@@ -1,0 +1,1 @@
+SiLabel.py 提供了比 QLabel 更加强大的标签类型：``SiLabel`` ``SiPixLabel`` ``SiDraggableLabel``
