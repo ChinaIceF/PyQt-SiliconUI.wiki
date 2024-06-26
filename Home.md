@@ -10,4 +10,8 @@
  * SiliconUI 以“块”为设计理念，在提升美观度的基础上增强界面逻辑性，为用户提供逻辑清晰的操作界面。
 
 ## 目录
+* 按类区分  
+[控件列表](https://github.com/ChinaIceF/PyQt-SiliconUI/wiki/Silicon-控件)  
 
+* 按文件区分
+[SiLabel.py](https://github.com/ChinaIceF/PyQt-SiliconUI/wiki/SiLabel.py)  
